@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms glass_reentrancy_blocked
+#print axioms glass_underpaid_rejected
+#print axioms glass_zero_owner_rejected
+#print axioms glass_mint_preserves_cap
+#print axioms glass_mint_conserves_supply_diff
+end LeanVerify
